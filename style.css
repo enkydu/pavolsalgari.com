@@ -21,6 +21,7 @@ a:hover {
 }
 
 span { 
+	display: inline-block;
 	border-width: 5px;
 	border-color: #ffffff;
 	border-style: solid;
