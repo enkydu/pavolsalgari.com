@@ -1,0 +1,46 @@
+html {
+}
+
+* { -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box; }
+
+body, div, h1, h2, h3, p, ul, ol, li, header, section, aside, footer, button {
+	margin: 0; width: 100%; padding: 0; border: 0; list-style: none; font-size: 62,5%;}
+
+a {
+    font-family: Helvetica; 
+	font-size: 2.5em;
+	text-decoration: none;
+	color: #000000;
+}
+
+a:hover {
+    font-family: Helvetica; 
+	font-size: 2.5em;
+	text-decoration: underline;
+	color: #000000;
+}
+
+span { 
+	border-width: 5px;
+	border-color: #000000;
+	border-style: solid;
+	padding: 20px;
+}
+
+.container{
+    font-family: 'Lato', Helvetica, sans-serif; 
+	font-size: 3.5em;
+	color: #000000;
+	text-align: center;
+	padding-top: 75px;
+}
+
+.social{
+    font-family: Helvetica; 
+	font-size: 1em;
+	margin-top: 70px;
+	width: 100%;
+	text-align: center;
+	letter-spacing: 15px;
+  	color: #000000;
+}
