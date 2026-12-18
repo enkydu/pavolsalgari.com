@@ -30,7 +30,7 @@ span {
 .container{
     font-family: 'Lato', Helvetica, sans-serif; 
 	font-size: 3.5em;
-	color: #000000;
+	color: #fffff;
 	text-align: center;
 	padding-top: 75px;
 }
@@ -42,7 +42,7 @@ span {
 	width: 100%;
 	text-align: center;
 	letter-spacing: 15px;
-  	color: #000000;
+  	color: #fffff;
 }
 
 body {
