@@ -25,6 +25,7 @@ span {
 	border-color: #ffffff;
 	border-style: solid;
 	padding: 20px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
 }
 
 .container{
